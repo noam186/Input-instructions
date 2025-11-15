@@ -10,7 +10,6 @@ namespace Input_instructions
     {
         static void Main()
         {
-            targil5();
         }
         static void targil1()
         {
